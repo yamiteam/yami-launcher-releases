@@ -6,17 +6,17 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.32/Yami-Setup-0.1.32.exe"><img width="510" alt="Скачать Yami Launcher 0.1.32 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.33/Yami-Setup-0.1.33.exe"><img width="510" alt="Скачать Yami Launcher 0.1.33 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.32/Yami-Setup-0.1.32.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.33/Yami-Setup-0.1.33.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.1.32.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
+1. Скачай и открой **Yami-Setup-0.1.33.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
-3. Нажми кнопку установки или обновления. Установщик скачает ещё **86,2 МБ**, проверит файлы и откроет Yami.
+3. Нажми кнопку установки или обновления. Установщик скачает ещё **86,3 МБ**, проверит файлы и откроет Yami.
 
 При обновлении старой установки резервная копия заменённых файлов сохранится рядом с ней. Для запуска используй ярлык на рабочем столе или **Yami Launcher.exe** внутри выбранной папки.
 
@@ -25,6 +25,14 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.1.33 · Языки, перевод и мастерская скинов](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.33)
+
+* В настройках можно выбрать русский или английский язык интерфейса.
+* Для перевода сообщения нажми на него правой кнопкой мыши и подтверди отправку текста в MyMemory. В карточке мода можно перевести краткое и полное описание. Язык перевода совпадает с языком Yami.
+* Повторное нажатие «Рисовать скин» возвращает открытую мастерскую. В «Скинах игроков» появились компактные карточки. Чтобы дать работе название, выбери «Поделиться» → «В галерею». Новая публикация заменит предыдущую.
+* Выпадающие списки получили единое оформление. При выборе получателя скина теперь видны аватары и статус друзей.
+* Счётчик модераторов учитывает самого модератора. Адрес почты сохраняется при переходе от входа к регистрации.
 
 ### [0.1.32 · Связь с другом и каталог модов](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.32)
 

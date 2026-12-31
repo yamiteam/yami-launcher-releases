@@ -6,15 +6,15 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.26/Yami-Setup-0.1.26.exe"><img width="510" alt="Скачать Yami Launcher 0.1.26 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.27/Yami-Setup-0.1.27.exe"><img width="510" alt="Скачать Yami Launcher 0.1.27 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 250 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.26/Yami-Setup-0.1.26.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 250 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.27/Yami-Setup-0.1.27.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.1.26.exe**. Если Yami уже запущен, закрой его.
+1. Скачай и открой **Yami-Setup-0.1.27.exe**. Если Yami уже запущен, закрой его.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
 3. Нажми кнопку установки или обновления. Установщик скачает ещё **199,3 МБ**, проверит файлы и откроет Yami.
 
@@ -25,6 +25,10 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.1.27 · Проводник и CurseForge](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.27)
+
+Папка сборки открывается поверх Yami. В окне CurseForge можно скачать несколько модов подряд, отметить нужные JAR и нажать «Проверить».
 
 ### [0.1.26 · Боковое меню и темы](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.26)
 

@@ -6,17 +6,17 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.30/Yami-Setup-0.1.30.exe"><img width="510" alt="Скачать Yami Launcher 0.1.30 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.31/Yami-Setup-0.1.31.exe"><img width="510" alt="Скачать Yami Launcher 0.1.31 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.30/Yami-Setup-0.1.30.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.31/Yami-Setup-0.1.31.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.1.30.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
+1. Скачай и открой **Yami-Setup-0.1.31.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
-3. Нажми кнопку установки или обновления. Установщик скачает ещё **56,5 МБ**, проверит файлы и откроет Yami.
+3. Нажми кнопку установки или обновления. Установщик скачает ещё **86,2 МБ**, проверит файлы и откроет Yami.
 
 При обновлении старой установки резервная копия заменённых файлов сохранится рядом с ней. Для запуска используй ярлык на рабочем столе или **Yami Launcher.exe** внутри выбранной папки.
 
@@ -25,6 +25,13 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.1.31 · Связь с другом до запуска игры](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.31)
+
+* На вкладке **Rotmates** можно заранее соединиться с другом напрямую или через Porthole. Оба включите связь и выберите один способ подключения. Прямое соединение раскрывает IP другу.
+* У обоих игроков обновите мод через **Rotmates → Установить в сборку** до **0.4.8.20**. Запустите совместимые сборки, оставьте Yami в трее и пригласите друга из мира. Подключать других друзей по-прежнему можно в игре.
+* Добавлена поддержка Minecraft 1.21.1 с Fabric 0.20.x. Сохранилась поддержка Forge 1.20.1 и NeoForge 1.21.1.
+* Уведомления Yami теперь звучат и в трее. Громкость можно настроить в лаунчере.
 
 ### [0.1.30 · Новый ярлык и Porthole](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.30)
 

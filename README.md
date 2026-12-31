@@ -6,17 +6,17 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.27/Yami-Setup-0.1.27.exe"><img width="510" alt="Скачать Yami Launcher 0.1.27 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.28/Yami-Setup-0.1.28.exe"><img width="510" alt="Скачать Yami Launcher 0.1.28 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 250 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.27/Yami-Setup-0.1.27.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 250 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.28/Yami-Setup-0.1.28.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.1.27.exe**. Если Yami уже запущен, закрой его.
+1. Скачай и открой **Yami-Setup-0.1.28.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
-3. Нажми кнопку установки или обновления. Установщик скачает ещё **199,3 МБ**, проверит файлы и откроет Yami.
+3. Нажми кнопку установки или обновления. Установщик скачает ещё **198,3 МБ**, проверит файлы и откроет Yami.
 
 При обновлении старой установки резервная копия заменённых файлов сохранится рядом с ней. Для запуска используй ярлык на рабочем столе или **Yami Launcher.exe** внутри выбранной папки.
 
@@ -25,6 +25,13 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.1.28 · Обновления и трей](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.28)
+
+- Обновление запускается с открытыми настройками и другими окнами Yami. Сохрани изменения до перезапуска. Minecraft нужно закрыть.
+- Крестик прячет Yami в трей. Левый клик возвращает окна, правый открывает меню с пунктом «Выйти».
+- При фоновой проверке Yami раз в минуту ищет новые версии. Для срочных релизов появится уведомление Windows. В ручном режиме проверка остаётся ручной.
+- Между стрелкой обновления и колокольчиком добавили отступ.
 
 ### [0.1.27 · Проводник и CurseForge](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.27)
 
@@ -49,3 +56,4 @@ Yami создаёт отдельную папку с названием сбор
 ### [0.1.23 · Обновления через GitHub](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.23)
 
 Добавили загрузку обновлений, проверку подписи и откат при сбое запуска. По умолчанию Yami спрашивает перед установкой. В настройках можно выбрать автоматическое обновление при запуске или ручную проверку.
+

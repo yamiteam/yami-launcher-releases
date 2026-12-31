@@ -6,16 +6,16 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Launcher.exe"><img width="510" alt="Скачать Yami Launcher 0.1.25 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/main/assets/download25.png"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Setup.exe"><img width="510" alt="Скачать Yami Launcher 0.1.25 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/main/assets/download25.png"></a>
 
-[Windows x64 · 230 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Launcher.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 372 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Setup.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Launcher.exe**. Если Yami уже запущен, закрой его.
-2. Проверь предложенную папку или выбери новую. Оставь галочку, если нужен ярлык на рабочем столе.
+1. Скачай и открой **Yami-Setup.exe**. Если Yami уже запущен, закрой его.
+2. Проверь предложенную папку или выбери новую. Поставь галочку, если нужен ярлык на рабочем столе.
 3. Нажми кнопку установки или обновления. Установщик скачает ещё **199,6 МБ**, проверит файлы и откроет Yami.
 
 При обновлении старой установки резервная копия заменённых файлов сохранится рядом с ней. Для запуска используй ярлык на рабочем столе или **Yami Launcher.exe** внутри выбранной папки.
@@ -28,7 +28,7 @@
 
 ### [0.1.25 · Установщик и загрузки](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.25)
 
-Установщик ищет предыдущие версии, предлагает выбрать папку и создать ярлык. Yami загружает обновления в четыре потока и показывает скорость, объём и оставшееся время.
+При запуске установщика тебя встречает пиксельный паучок. Установщик ищет предыдущие версии, предлагает выбрать папку и создать ярлык. Yami загружает обновления в четыре потока и показывает скорость, объём и оставшееся время.
 
 
 
@@ -39,4 +39,5 @@
 ### [0.1.23 · Обновления через GitHub](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.23)
 
 Добавили загрузку обновлений, проверку подписи и откат при сбое запуска. По умолчанию Yami спрашивает перед установкой. В настройках можно выбрать автоматическое обновление при запуске или ручную проверку.
+
 

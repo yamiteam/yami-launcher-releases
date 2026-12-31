@@ -6,15 +6,15 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.31/Yami-Setup-0.1.31.exe"><img width="510" alt="Скачать Yami Launcher 0.1.31 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.32/Yami-Setup-0.1.32.exe"><img width="510" alt="Скачать Yami Launcher 0.1.32 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.31/Yami-Setup-0.1.31.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.32/Yami-Setup-0.1.32.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.1.31.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
+1. Скачай и открой **Yami-Setup-0.1.32.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
 3. Нажми кнопку установки или обновления. Установщик скачает ещё **86,2 МБ**, проверит файлы и откроет Yami.
 
@@ -25,6 +25,12 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.1.32 · Связь с другом и каталог модов](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.32)
+
+* В **Rotmates → Связь с другом** появились пиксельные островки и индикатор подключения. Выберите «Напрямую» или «Porthole» на обоих компьютерах. Когда увидите «Можно играть», запускайте совместимые сборки.
+* Нажми на карточку мода, чтобы прочитать описание и выбрать версию. Установка начинается отдельно.
+* Если сеанс истёк, при загрузке скинов и галереи Yami попробует восстановить сохранённый вход. Если это невозможно, появится кнопка входа в Yami.
 
 ### [0.1.31 · Связь с другом до запуска игры](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.31)
 

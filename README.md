@@ -6,25 +6,31 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.24/Yami-0.1.24-win-x64.zip"><img src="./download.png" alt="Скачать Yami Launcher 0.1.24 для Windows x64" width="510"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Launcher.exe"><img width="510" alt="Скачать Yami Launcher 0.1.25 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/main/assets/download25.png"></a>
 
-[Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового) · [Скачать 0.1.23](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.23/Yami-0.1.23-win-x64.zip)
+[Windows x64 · 230 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Launcher.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Распакуй ZIP целиком в папку, куда у тебя есть доступ на запись.
-2. Открой папку **Yami** и запусти **Yami Launcher.exe**.
-3. Выбери сборку или создай её в разделе **Версии**.
+1. Скачай и открой **Yami-Launcher.exe**. Если Yami уже запущен, закрой его.
+2. Проверь предложенную папку или выбери новую. Оставь галочку, если нужен ярлык на рабочем столе.
+3. Нажми кнопку установки или обновления. Установщик скачает ещё **199,6 МБ**, проверит файлы и откроет Yami.
+
+При обновлении старой установки резервная копия заменённых файлов сохранится рядом с ней. Для запуска используй ярлык на рабочем столе или **Yami Launcher.exe** внутри выбранной папки.
 
 ## Как обновиться
 
-Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Yami проверит подпись и целостность архива перед установкой.
-
-Ручная проверка доступна в **Настройки → Обновления Yami**. Если у тебя 0.1.22 или более ранняя версия, один раз скачай и распакуй полную сборку. Файл latest.json нужен только лаунчеру.
+Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.1.25 · Установщик и загрузки](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.25)
+
+Установщик ищет предыдущие версии, предлагает выбрать папку и создать ярлык. Yami загружает обновления в четыре потока и показывает скорость, объём и оставшееся время.
+
+
 
 ### [0.1.24 · Пиксельный паучок](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.24)
 
@@ -33,3 +39,4 @@
 ### [0.1.23 · Обновления через GitHub](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.1.23)
 
 Добавили загрузку обновлений, проверку подписи и откат при сбое запуска. По умолчанию Yami спрашивает перед установкой. В настройках можно выбрать автоматическое обновление при запуске или ручную проверку.
+

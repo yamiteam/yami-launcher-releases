@@ -6,7 +6,7 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Setup-0.1.25.exe"><img width="510" alt="Скачать Yami Launcher 0.1.25 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/main/assets/download25.png"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Setup-0.1.25.exe"><img width="510" alt="Скачать Yami Launcher 0.1.25 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/562b3dc6af4ec11f3680853f31efcce40ebe81cb/assets/download25.png"></a>
 
 [Windows x64 · 250 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.1.25/Yami-Setup-0.1.25.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 

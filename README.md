@@ -6,15 +6,15 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.6/Yami-Setup-0.2.6.exe"><img width="510" alt="Скачать Yami Launcher 0.2.6 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.7/Yami-Setup-0.2.7.exe"><img width="510" alt="Скачать Yami Launcher 0.2.7 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.6/Yami-Setup-0.2.6.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.7/Yami-Setup-0.2.7.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.2.6.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
+1. Скачай и открой **Yami-Setup-0.2.7.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
 3. Нажми кнопку установки или обновления. Установщик скачает ещё **88,7 МБ**, проверит файлы и откроет Yami.
 
@@ -25,6 +25,12 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.2.7 · Проверка сборок](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.2.7)
+
+* **Проверить сборку** возвращает недостающие файлы для новых сборок из каталога и Craft to Exile 2 версии 2.1.4 с исходными данными о версии. Изменённые и отключённые файлы сохраняются.
+* Если в установщике CurseForge остались обязательные файлы, нажми **Докачать автоматически**. Yami проверит источники и папку «Загрузки». Для части файлов потребуется загрузка у автора.
+* Устанавливая Rotmates, можно переключаться между разделами, пока Yami проверяет сборки.
 
 ### [0.2.6 · Групповая связь в Rotmates](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.2.6)
 

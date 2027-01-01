@@ -6,15 +6,15 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.4/Yami-Setup-0.2.4.exe"><img width="510" alt="Скачать Yami Launcher 0.2.4 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.5/Yami-Setup-0.2.5.exe"><img width="510" alt="Скачать Yami Launcher 0.2.5 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.4/Yami-Setup-0.2.4.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.5/Yami-Setup-0.2.5.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.2.4.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
+1. Скачай и открой **Yami-Setup-0.2.5.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
 3. Нажми кнопку установки или обновления. Установщик скачает ещё **86,4 МБ**, проверит файлы и откроет Yami.
 
@@ -25,6 +25,13 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.2.5 · Сортировка по загрузкам](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.2.5)
+
+* На Modrinth и CurseForge первыми показываются самые скачиваемые моды, ресурспаки, шейдеры и сборки.
+* В режиме «По загрузкам» Yami дополнительно упорядочивает карточки на каждой странице по числу скачиваний.
+* Другую сортировку можно выбрать вручную. Кнопка «Сбросить» возвращает сортировку по загрузкам.
+
 
 ### [0.2.4 · Сборки в сообществе](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.2.4)
 

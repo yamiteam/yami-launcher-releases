@@ -6,17 +6,17 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.7/Yami-Setup-0.2.7.exe"><img width="510" alt="Скачать Yami Launcher 0.2.7 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.8/Yami-Setup-0.2.8.exe"><img width="510" alt="Скачать Yami Launcher 0.2.8 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.7/Yami-Setup-0.2.7.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.8/Yami-Setup-0.2.8.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.2.7.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
+1. Скачай и открой **Yami-Setup-0.2.8.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
-3. Нажми кнопку установки или обновления. Установщик скачает ещё **88,7 МБ**, проверит файлы и откроет Yami.
+3. Нажми кнопку установки или обновления. Установщик скачает ещё **90,8 МБ**, проверит файлы и откроет Yami.
 
 При обновлении старой установки резервная копия заменённых файлов сохранится рядом с ней. Для запуска используй ярлык на рабочем столе или **Yami Launcher.exe** внутри выбранной папки.
 
@@ -25,6 +25,11 @@
 Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
 
 ## Что нового
+
+### [0.2.8 · Вход друзей в мир и запуск игры](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.2.8)
+
+* **Rotmates 0.4.8.22** исправляет ошибку при подключении к миру друга на Forge 1.20.1. Закрой Minecraft, обнови Yami и открой **Rotmates → Установить в сборку → Обновить** рядом с нужной сборкой.
+* Вкладки доступны во время подготовки, загрузки и запуска Minecraft.
 
 ### [0.2.7 · Проверка сборок](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.2.7)
 

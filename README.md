@@ -6,25 +6,32 @@
 
 Сборки Minecraft Java, моды и друзья в одном лаунчере.
 
-<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.9/Yami-Setup-0.2.9.exe"><img width="510" alt="Скачать Yami Launcher 0.2.9 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
+<a href="https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.3.0/Yami-Setup-0.3.0.exe"><img width="510" alt="Скачать Yami Launcher 0.3.0 для Windows x64" src="https://raw.githubusercontent.com/yamiteam/yami-launcher-releases/52a4a6794fba3922970dfc9f098ebfc2b7fa468e/download.svg"></a>
 
-[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.2.9/Yami-Setup-0.2.9.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
+[Windows x64 · 332 КБ](https://github.com/yamiteam/yami-launcher-releases/releases/download/v0.3.0/Yami-Setup-0.3.0.exe) · [Все версии](https://github.com/yamiteam/yami-launcher-releases/releases) · [Что нового](#что-нового)
 
 </div>
 
 ## Первый запуск
 
-1. Скачай и открой **Yami-Setup-0.2.9.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
+1. Скачай и открой **Yami-Setup-0.3.0.exe**. Если Yami работает в трее, выбери «Выйти» в меню значка.
 2. Проверь предложенную папку или выбери новую. Включи переключатель, если нужен ярлык на рабочем столе.
-3. Нажми кнопку установки или обновления. Установщик скачает ещё **90,8 МБ**, проверит файлы и откроет Yami.
+3. Нажми кнопку установки или обновления. Установщик скачает ещё **93,1 МБ**, проверит файлы и откроет Yami.
 
 При обновлении старой установки резервная копия заменённых файлов сохранится рядом с ней. Для запуска используй ярлык на рабочем столе или **Yami Launcher.exe** внутри выбранной папки.
 
 ## Как обновиться
 
-Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления Yami**.
+Начиная с 0.1.23 рядом с колокольчиком появляется стрелка, когда доступна новая версия. Закрой Minecraft, нажми стрелку и выбери **Обновить и перезапустить**. Ручная проверка доступна в **Настройки → Обновления и управление → Проверить обновления**.
 
 ## Что нового
+
+### [0.3.0 · Загрузки и сборки](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.3.0)
+
+* После обрыва связи или перезапуска открой очередь рядом с колокольчиком и нажми **Продолжить**. Yami проверит сохранённые файлы и докачает недостающие.
+* **Проверить сборку** сверяет файлы с исходной версией. Для замены изменённых файлов Yami запросит подтверждение и сохранит резервную копию.
+* В библиотеке доступны поиск и избранное. Для новых сборок Yami подбирает память с учётом числа модов и свободной ОЗУ.
+* Ограниченные авторами файлы можно добавить в окне установки. Для Craft to Exile 2 версии 2.1.4 могут понадобиться четыре файла. Вход через Microsoft зависит от допуска приложения к Minecraft Java API.
 
 ### [0.2.9 · Папки сборок и ресурспаки](https://github.com/yamiteam/yami-launcher-releases/releases/tag/v0.2.9)
 
